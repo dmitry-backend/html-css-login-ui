@@ -20,7 +20,7 @@ The goal of this project is to practice structuring a simple user interface in a
 ## Project Structure
 
 ```text
-project/
+html-css-login-ui/
 ├── index.html
 ├── styles.css
 ├── README.md
